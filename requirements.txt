@@ -315,7 +315,7 @@ python-pptx==0.6.23
     # via unstructured
 pytz==2023.3.post1
     # via pandas
-pyyaml==6.0.1
+pyyaml==6.0.5
     # via
     #   huggingface-hub
     #   kubernetes
